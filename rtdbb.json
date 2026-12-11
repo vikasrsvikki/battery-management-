@@ -1,0 +1,134 @@
+{
+  "devices": {
+    "4NI23EC121": {
+      "history": {
+        "-P8Yfq-VUHTQb7df9TyU": {
+          "ms": 40368,
+          "state": "GOOD",
+          "t": 24,
+          "v": 15
+        },
+        "-P8Yg0W0PFQ8ch9PZn9g": {
+          "ms": 50362,
+          "state": "GOOD",
+          "t": 24,
+          "v": 15
+        },
+        "-P8Yg9YHESCNoe7Z2iz0": {
+          "ms": 60364,
+          "state": "LOW",
+          "t": 24,
+          "v": 12.11
+        },
+        "-P8YgBpXErNTrB5uP5ni": {
+          "ms": 70368,
+          "state": "CRITICAL",
+          "t": 24,
+          "v": 6.11
+        },
+        "-P8YgFEOZa_bOYjsjoo4": {
+          "ms": 80368,
+          "state": "OVERHEAT",
+          "t": 80,
+          "v": 6.11
+        },
+        "-P8YgHsdJZp7YfofaY_T": {
+          "ms": 90375,
+          "state": "OVERHEAT",
+          "t": 80,
+          "v": 15
+        },
+        "-P8YgY-L-6Xy-FNCoYfa": {
+          "ms": 100375,
+          "state": "GOOD",
+          "t": 29.9,
+          "v": 15
+        },
+        "-P8YgaAS5KN4SLtEMir3": {
+          "ms": 110383,
+          "state": "GOOD",
+          "t": 29.9,
+          "v": 15
+        },
+        "-P8YgdMPLNXPhjfdpUvD": {
+          "ms": 120385,
+          "state": "GOOD",
+          "t": 29.9,
+          "v": 15
+        },
+        "-P8YgfkjGoemVEw0njan": {
+          "ms": 130390,
+          "state": "GOOD",
+          "t": 29.9,
+          "v": 15
+        },
+        "-P8Ygiu-WJEw9PwaWvid": {
+          "ms": 140394,
+          "state": "CRITICAL",
+          "t": 29.9,
+          "v": 11.67
+        },
+        "-P8Ygllca0mKRk706VgI": {
+          "ms": 150400,
+          "state": "LOW",
+          "t": 29.9,
+          "v": 11.83
+        },
+        "-P8YgotPiOvOm6qWh0lt": {
+          "ms": 160400,
+          "state": "OVERHEAT",
+          "t": 80,
+          "v": 11.83
+        },
+        "-P8YgroN3rKo4Wsfd6N5": {
+          "ms": 170407,
+          "state": "LOW",
+          "t": 29.9,
+          "v": 11.83
+        },
+        "-P8Ygum3ZtHrtYXKgyc-": {
+          "ms": 180410,
+          "state": "LOW",
+          "t": 29.9,
+          "v": 11.83
+        },
+        "-P8YgwurYDDq_VLJnXLh": {
+          "ms": 190415,
+          "state": "LOW",
+          "t": 29.9,
+          "v": 11.83
+        },
+        "-P8Yh0Tb9Q8Ul5GPQUID": {
+          "ms": 200421,
+          "state": "LOW",
+          "t": 29.9,
+          "v": 11.83
+        },
+        "-P8Yh2vbE4-x-NdM95zo": {
+          "ms": 212972,
+          "state": "CRITICAL",
+          "t": 29.9,
+          "v": 0.72
+        },
+        "-P8Yh6BK0JmFs3AUZbih": {
+          "ms": 222974,
+          "state": "OVERHEAT",
+          "t": 80,
+          "v": 0.72
+        },
+        "-P8Yh8ygfU6D5QHBW7Hi": {
+          "ms": 232983,
+          "state": "GOOD",
+          "t": 26.5,
+          "v": 14.28
+        }
+      },
+      "latest": {
+        "ms": 232983,
+        "state": "GOOD",
+        "t": 26.5,
+        "v": 14.28
+      }
+    }
+  }
+}
